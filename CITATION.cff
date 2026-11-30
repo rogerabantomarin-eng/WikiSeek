@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Si usas estos libros, cita la obra correspondiente."
+title: "WikiSeek: biblioteca y libros de Roger Abanto Marín"
+authors:
+  - family-names: "Abanto Marín"
+    given-names: "Roger Alejandro"
+    orcid: "https://orcid.org/0000-0003-4828-6290"
+year: 2026
+url: "https://rogerabantomarin-eng.github.io/WikiSeek/"
