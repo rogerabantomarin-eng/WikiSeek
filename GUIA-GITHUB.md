@@ -1,4 +1,4 @@
-# Guía completa: pasar WikiSeek a tu cuenta personal y mantenerlo tú mismo
+# Guía completa: pasar wikiseek a tu cuenta personal y mantenerlo tú mismo
 
 Esta guía tiene dos partes.
 

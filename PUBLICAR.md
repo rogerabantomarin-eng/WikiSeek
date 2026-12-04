@@ -1,4 +1,4 @@
-# Publicar en WikiSeek (2 minutos, desde la tablet)
+# Publicar en wikiseek (2 minutos, desde la tablet)
 
 No hay que tocar el menú, ni la portada, ni `CITATION.cff`, ni ramas. Solo crear
 un archivo de texto y darle a **Commit changes**. GitHub hace el resto.

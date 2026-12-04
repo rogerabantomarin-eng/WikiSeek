@@ -2,7 +2,7 @@
 
 *La psiquiatrÃ­a del porvenir* ya estÃ¡ en KDP Select con el ISBN **979-8-14-307084-4**.
 
-KDP Select exige exclusividad del eBook. Por eso **no puede haber PDF/EPUB completos** en Zenodo, GitHub ni WikiSeek. La muestra de los capÃ­tulos 1 y 2 sÃ­ puede publicarse.
+KDP Select exige exclusividad del eBook. Por eso **no puede haber PDF/EPUB completos** en Zenodo, GitHub ni wikiseek. La muestra de los capÃ­tulos 1 y 2 sÃ­ puede publicarse.
 
 ## 1. Zenodo
 

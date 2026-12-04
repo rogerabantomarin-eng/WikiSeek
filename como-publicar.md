@@ -1,4 +1,4 @@
-# Cómo publicar en WikiSeek (3 pasos, desde el teléfono)
+# Cómo publicar en wikiseek (3 pasos, desde el teléfono)
 
 Ya no hay que tocar `index.html`, ni el menú, ni `CITATION.cff`, ni ramas.
 Escribe un archivo de texto en `fuentes/` y GitHub hace el resto solo.

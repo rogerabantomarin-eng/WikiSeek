@@ -1,4 +1,4 @@
-PUBLICADOR AUTOMÁTICO DE WikiSeek — instalar una vez
+PUBLICADOR AUTOMÁTICO DE wikiseek — instalar una vez
 ====================================================
 
 Este paquete añade 5 archivos y, de paso, publica tu monografía sobre

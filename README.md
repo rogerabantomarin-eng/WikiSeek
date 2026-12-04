@@ -1,17 +1,17 @@
-# WikiSeek — sitio público
+# wikiseek — sitio público
 
 > **Para publicar un artículo nuevo:** abre
 > <https://github.com/rogerabantomarin-eng/wikiseek/new/main/fuentes>,
 > escribe el nombre `algo.md`, pega el texto y pulsa *Commit changes*.
 > Instrucciones completas en [`PUBLICAR.md`](PUBLICAR.md).
 
-Sitio estático de la biblioteca WikiSeek, los tres libros y los protocolos de investigación de Roger Abanto Marín.
+Sitio estático de la biblioteca wikiseek, los tres libros y los protocolos de investigación de Roger Abanto Marín.
 
 Publicado en: https://rogerabantomarin-eng.github.io/wikiseek/
 
 ## Qué contiene
 
-- `index.html` — portada de WikiSeek, con la sección “Libros”.
+- `index.html` — portada de wikiseek, con la sección “Libros”.
 - `libros/` — índice, fichas de los tres libros, portadas y muestras PDF de dos capítulos.
 - `articulos/`, `assets/`, `documentos/` — biblioteca original.
 - `investigacion/` — tres protocolos abiertos y convocatoria a residentes.

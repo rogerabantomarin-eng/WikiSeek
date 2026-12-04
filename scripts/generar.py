@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera WikiSeek a partir de los artículos en Markdown de `fuentes/`.
+"""Genera wikiseek a partir de los artículos en Markdown de `fuentes/`.
 
 Uso normal (lo hace GitHub solo, no hace falta ejecutarlo a mano):
 
