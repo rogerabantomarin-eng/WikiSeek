@@ -132,5 +132,17 @@
     ],
     "palabras": 8517,
     "card": true
+  },
+  {
+    "slug": "mi-tema",
+    "titulo": "Mi tema",
+    "menu": "Mi tema",
+    "resumen": "",
+    "categoria": "temas",
+    "tipo": "Artículo",
+    "fecha": "2026-12-04",
+    "etiquetas": [],
+    "palabras": 1899,
+    "card": true
   }
 ]
