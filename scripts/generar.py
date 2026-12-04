@@ -50,7 +50,7 @@ METADATA = os.path.join(BASE, "metadata", "articulos.json")
 INDICE = os.path.join(BASE, "index.html")
 SEARCH_DATA = os.path.join(BASE, "assets", "search-data.js")
 SITEMAP = os.path.join(BASE, "sitemap.xml")
-SITIO = "https://rogerabantomarin-eng.github.io/WikiSeek"
+SITIO = "https://rogerabantomarin-eng.github.io/wikiseek"
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
          "agosto", "septiembre", "octubre", "noviembre", "diciembre"]

@@ -6,10 +6,10 @@ un archivo de texto y darle a **Commit changes**. GitHub hace el resto.
 ## El enlace directo (guárdalo en favoritos)
 
 **Artículo nuevo:**
-<https://github.com/rogerabantomarin-eng/WikiSeek/new/main/fuentes>
+<https://github.com/rogerabantomarin-eng/wikiseek/new/main/fuentes>
 
 **Subir un archivo (PDF, imagen):**
-<https://github.com/rogerabantomarin-eng/WikiSeek/upload/main/documentos>
+<https://github.com/rogerabantomarin-eng/wikiseek/upload/main/documentos>
 
 Esos dos enlaces abren el editor **ya dentro de la carpeta correcta**. No hay que
 buscar menús ni escribir rutas.

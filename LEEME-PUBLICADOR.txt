@@ -5,7 +5,7 @@ Este paquete añade 5 archivos y, de paso, publica tu monografía sobre
 efectos extrapiramidales y síndrome neuroléptico maligno.
 
 1. Descomprime el ZIP en la tablet o en la computadora.
-2. Entra en github.com/rogerabantomarin-eng/WikiSeek
+2. Entra en github.com/rogerabantomarin-eng/wikiseek
 3. Pulsa "Add file" -> "Upload files".
 4. Arrastra (o selecciona) las carpetas .github, scripts, articulos y fuentes,
    y los archivos como-publicar.md y este LEEME.

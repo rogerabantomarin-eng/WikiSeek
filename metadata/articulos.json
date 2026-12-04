@@ -115,27 +115,22 @@
     "card": true
   },
   {
-    "slug": "mi-articulo",
-    "titulo": "Mi articulo",
-    "menu": "Mi articulo",
-    "resumen": "",
+    "slug": "tratado-semiologia-psicopatologia",
+    "titulo": "Tratado de semiología psiquiátrica y psicopatología contemporánea",
+    "menu": "Semiología",
+    "resumen": "Entrevista clínica, examen del estado mental y psicopatología de los procesos parciales: de la fenomenología clásica a los modelos dimensionales contemporáneos.",
     "categoria": "temas",
-    "tipo": "Artículo",
+    "tipo": "Tratado",
     "fecha": "2026-12-04",
-    "etiquetas": [],
-    "palabras": 0,
-    "card": true
-  },
-  {
-    "slug": "mi-documento",
-    "titulo": "Mi documento.",
-    "menu": "Mi documento.",
-    "resumen": "",
-    "categoria": "temas",
-    "tipo": "Artículo",
-    "fecha": "2026-12-04",
-    "etiquetas": [],
-    "palabras": 0,
+    "etiquetas": [
+      "semiología",
+      "psicopatología",
+      "EEM",
+      "HiTOP",
+      "RDoC",
+      "entrevista clínica"
+    ],
+    "palabras": 8517,
     "card": true
   }
 ]

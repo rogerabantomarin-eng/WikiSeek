@@ -1,13 +1,13 @@
 # WikiSeek — sitio público
 
 > **Para publicar un artículo nuevo:** abre
-> <https://github.com/rogerabantomarin-eng/WikiSeek/new/main/fuentes>,
+> <https://github.com/rogerabantomarin-eng/wikiseek/new/main/fuentes>,
 > escribe el nombre `algo.md`, pega el texto y pulsa *Commit changes*.
 > Instrucciones completas en [`PUBLICAR.md`](PUBLICAR.md).
 
 Sitio estático de la biblioteca WikiSeek, los tres libros y los protocolos de investigación de Roger Abanto Marín.
 
-Publicado en: https://rogerabantomarin-eng.github.io/WikiSeek/
+Publicado en: https://rogerabantomarin-eng.github.io/wikiseek/
 
 ## Qué contiene
 
@@ -41,8 +41,8 @@ Abre `http://localhost:8000/`.
 4. Commit.
 5. **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: main → Folder: /(root) → Save**.
 6. Espera 1–2 minutos. La URL será:
-   `https://rogerabantomarin-eng.github.io/WikiSeek/`
-7. Ejecuta `configurar-url.ps1` con esa URL para reemplazar `https://rogerabantomarin-eng.github.io/WikiSeek` en los metadatos, el sitemap y las citas.
+   `https://rogerabantomarin-eng.github.io/wikiseek/`
+7. Ejecuta `configurar-url.ps1` con esa URL para reemplazar `https://rogerabantomarin-eng.github.io/wikiseek` en los metadatos, el sitemap y las citas.
 
 ## Publicar en Netlify Drop (alternativa rápida)
 
@@ -60,7 +60,7 @@ Este paquete público **no incluye ningún libro completo**: solo fichas, portad
 
 ## Qué reemplazar
 
-- `https://rogerabantomarin-eng.github.io/WikiSeek` → tu URL real (lo hace `configurar-url.ps1`).
+- `https://rogerabantomarin-eng.github.io/wikiseek` → tu URL real (lo hace `configurar-url.ps1`).
 - Enlaces de Amazon: ahora son búsquedas. Cuando tengas los enlaces directos, edítalos en `libros/*.html`.
 - Enlaces de Google Play y Apple Books: agrégalos cuando estén publicados.
 - ISBN de *La psiquiatría del porvenir*: 979-8-14-307084-4.
