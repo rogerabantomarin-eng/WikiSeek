@@ -113,5 +113,17 @@
     ],
     "palabras": 2759,
     "card": true
+  },
+  {
+    "slug": "mi-articulo",
+    "titulo": "Mi articulo",
+    "menu": "Mi articulo",
+    "resumen": "",
+    "categoria": "temas",
+    "tipo": "Artículo",
+    "fecha": "2026-12-04",
+    "etiquetas": [],
+    "palabras": 0,
+    "card": true
   }
 ]
