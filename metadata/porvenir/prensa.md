@@ -12,7 +12,7 @@ El texto dialoga con la tradición informacional de Pedro Ortiz Cabanillas y Eug
 
 El libro está disponible en acceso abierto en PDF y EPUB:
 
-https://rogerabantomarin-eng.github.io/WikiSeek/libros/porvenir.html
+https://rogerabantomarin-eng.github.io/wikiseek/libros/porvenir.html
 
 DOI: 10.5281/zenodo.24205039
 

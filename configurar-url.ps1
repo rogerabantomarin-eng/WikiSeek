@@ -5,8 +5,8 @@ $utf8 = New-Object System.Text.UTF8Encoding($false)
 $files = Get-ChildItem -Path $PSScriptRoot -Recurse -File -Include *.html,*.xml,*.txt,*.md,*.cff
 foreach ($f in $files) {
   $c = [IO.File]::ReadAllText($f.FullName, [Text.Encoding]::UTF8)
-  if ($c.Contains('https://rogerabantomarin-eng.github.io/WikiSeek')) {
-    $c = $c.Replace('https://rogerabantomarin-eng.github.io/WikiSeek', $Url)
+  if ($c.Contains('https://rogerabantomarin-eng.github.io/wikiseek')) {
+    $c = $c.Replace('https://rogerabantomarin-eng.github.io/wikiseek', $Url)
     [IO.File]::WriteAllText($f.FullName, $c, $utf8)
     Write-Host "Actualizado: $($f.FullName)"
   }

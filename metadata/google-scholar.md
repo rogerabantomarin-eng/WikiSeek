@@ -13,6 +13,6 @@
 6. Añade también el enlace de ORCID en tu perfil.
 
 Páginas:
-- https://rogerabantomarin-eng.github.io/WikiSeek/libros/neurociencias.html
-- https://rogerabantomarin-eng.github.io/WikiSeek/libros/tratamientos.html
-- https://rogerabantomarin-eng.github.io/WikiSeek/libros/porvenir.html
+- https://rogerabantomarin-eng.github.io/wikiseek/libros/neurociencias.html
+- https://rogerabantomarin-eng.github.io/wikiseek/libros/tratamientos.html
+- https://rogerabantomarin-eng.github.io/wikiseek/libros/porvenir.html

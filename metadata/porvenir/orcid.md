@@ -13,7 +13,7 @@ ORCID: https://orcid.org/0000-0003-4828-6290
 - Language: Spanish
 - ISBN: [si ya lo tienes]
 - DOI: 10.5281/zenodo.24205039
-- URL: https://rogerabantomarin-eng.github.io/WikiSeek/libros/porvenir.html
+- URL: https://rogerabantomarin-eng.github.io/wikiseek/libros/porvenir.html
 - Description: ensayo crítico sobre el futuro de la psiquiatría, del biomarcador al psicomarcador.
 
 ## Opción B: BibTeX

@@ -10,7 +10,7 @@
 - **ISBN:** en trámite
 - **DOI:** 10.5281/zenodo.24205039
 - **Licencia:** CC BY 4.0
-- **URL:** https://rogerabantomarin-eng.github.io/WikiSeek/libros/porvenir.html
+- **URL:** https://rogerabantomarin-eng.github.io/wikiseek/libros/porvenir.html
 - **ORCID:** https://orcid.org/0000-0003-4828-6290
 
 ## Materias

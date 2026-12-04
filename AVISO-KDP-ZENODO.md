@@ -28,7 +28,7 @@ Luego sube el paquete nuevo, que ya no incluye esos archivos y sÃ­ incluye `li
 
 Abre estas URLs y confirma que dan 404:
 
-- https://rogerabantomarin-eng.github.io/WikiSeek/libros/archivos/la-psiquiatria-del-porvenir.pdf
-- https://rogerabantomarin-eng.github.io/WikiSeek/libros/archivos/la-psiquiatria-del-porvenir.epub
+- https://rogerabantomarin-eng.github.io/wikiseek/libros/archivos/la-psiquiatria-del-porvenir.pdf
+- https://rogerabantomarin-eng.github.io/wikiseek/libros/archivos/la-psiquiatria-del-porvenir.epub
 
 Si alguna sigue abriendo, el archivo completo sigue pÃºblico y KDP puede retirar el libro.

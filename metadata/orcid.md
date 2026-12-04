@@ -14,7 +14,7 @@ No necesitas DOI ni PubMed. Entra a **Works → + Add → Add work manually**. E
 - **Language:** Spanish
 - **ISBN:** 979-8-14-047122-4
 - **DOI:** pendiente
-- **URL:** https://rogerabantomarin-eng.github.io/WikiSeek/libros/neurociencias.html
+- **URL:** https://rogerabantomarin-eng.github.io/wikiseek/libros/neurociencias.html
 - **Description:** Un puente entre la neurociencia contemporánea y la práctica psiquiátrica. A partir de la pregunta por la consciencia, el libro recorre la neurona, la plasticidad, el yo corporal, narrativo y agente, y los cuatro estadios que organizan la experiencia. Cada capítulo combina evidencia, casos clínicos y una escritura pensada para la guardia.
 ### Tratamientos en psiquiatría: El arte de restaurar las redes
 - **Work type:** Book
@@ -24,7 +24,7 @@ No necesitas DOI ni PubMed. Entra a **Works → + Add → Add work manually**. E
 - **Language:** Spanish
 - **ISBN:** 979-8-14-048916-8
 - **DOI:** pendiente
-- **URL:** https://rogerabantomarin-eng.github.io/WikiSeek/libros/tratamientos.html
+- **URL:** https://rogerabantomarin-eng.github.io/wikiseek/libros/tratamientos.html
 - **Description:** Manual clínico para pensar el tratamiento como restauración de redes. Recorre los fundamentos —circuitos, farmacología, placebo, medición, polifarmacia— y los grandes síndromes, con énfasis en decisiones reales: qué combinar, cuándo cambiar, cómo medir y cuándo retirar.
 ### La psiquiatría del porvenir: Hacia un nuevo paradigma en psiquiatría
 - **Work type:** Book
@@ -34,7 +34,7 @@ No necesitas DOI ni PubMed. Entra a **Works → + Add → Add work manually**. E
 - **Language:** Spanish
 - **ISBN:** pendiente
 - **DOI:** 10.5281/zenodo.24205039
-- **URL:** https://rogerabantomarin-eng.github.io/WikiSeek/libros/porvenir.html
+- **URL:** https://rogerabantomarin-eng.github.io/wikiseek/libros/porvenir.html
 - **Description:** Ensayo crítico sobre el futuro de la psiquiatría. Del biomarcador al psicomarcador: por qué la promesa biológica no basta, qué es información, cómo se propaga en la red y qué programa de investigación podría reemplazar el modelo actual.
 
 

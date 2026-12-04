@@ -17,7 +17,7 @@ Todo se hace desde el navegador. No hace falta instalar Git, ni usar la terminal
 2. Correo: `rogerabantomarin@gmail.com` (el que elegiste).
 3. Contraseña larga y distinta de las demás. Guárdala en un lugar seguro.
 4. **Username**: `rogerabantomarin`. Es público y define la dirección del sitio:
-   `https://rogerabantomarin-eng.github.io/WikiSeek/`
+   `https://rogerabantomarin-eng.github.io/wikiseek/`
    Si estuviera ocupado, añade algo corto: `rogerabantomarin-md`, `rabanto-md`. Avísame y actualizo los archivos.
 5. Verifica el correo cuando GitHub te escriba.
 
@@ -49,7 +49,7 @@ Todo se hace desde el navegador. No hace falta instalar Git, ni usar la terminal
 2. En «Build and deployment»: **Source: Deploy from a branch**.
 3. **Branch: `main`** y carpeta **`/ (root)`**. **Save**.
 4. Espera 1–2 minutos y recarga. Arriba aparecerá: «Your site is live at…».
-5. Abre `https://rogerabantomarin-eng.github.io/WikiSeek/` y comprueba:
+5. Abre `https://rogerabantomarin-eng.github.io/wikiseek/` y comprueba:
    - La portada carga.
    - El menú tiene **Investigación**.
    - `…/investigacion/` lista los tres protocolos y los PDF descargan.
@@ -75,7 +75,7 @@ Si no vas a usarla más, con borrar el repositorio (A.5) es suficiente.
 
 ## A.7 Comprobar que quedó bien
 
-- [ ] `https://rogerabantomarin-eng.github.io/WikiSeek/` responde y se ve la portada.
+- [ ] `https://rogerabantomarin-eng.github.io/wikiseek/` responde y se ve la portada.
 - [ ] `…/investigacion/` abre y los tres PDF descargan.
 - [ ] El menú aparece igual en libros, artículos y documentos.
 - [ ] No queda ningún enlace que apunte al sitio antiguo.
@@ -140,7 +140,7 @@ Si al final el usuario de GitHub no es `rogerabantomarin`, hay dos formas de arr
    ```powershell
    .\configurar-url.ps1 -Url "https://TU-USUARIO.github.io/wikiseek"
    ```
-2. **A mano**: busca y reemplaza `https://rogerabantomarin-eng.github.io/WikiSeek` en los archivos `.html`, `.xml`, `.txt`, `.md` y `.cff`.
+2. **A mano**: busca y reemplaza `https://rogerabantomarin-eng.github.io/wikiseek` en los archivos `.html`, `.xml`, `.txt`, `.md` y `.cff`.
 
 Después vuelve a subir los archivos modificados.
 
