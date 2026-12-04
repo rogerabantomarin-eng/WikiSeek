@@ -1,12 +1,12 @@
 <!doctype html>
+<!-- Plantilla de artículo. NO se edita a mano: la rellena scripts/generar.py
+     a partir de un archivo de fuentes/. Para publicar, escribe un .md allí. -->
 <html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- 1. Cambia el título (aparece en la pestaña y en Google) -->
-<title>TÍTULO DEL ARTÍCULO · WikiSeek</title>
-<!-- 2. Cambia la descripción (una frase; es lo que se ve en Google) -->
-<meta name="description" content="Resumen en una frase del artículo.">
+<title>{{TITULO}} · WikiSeek</title>
+<meta name="description" content="{{DESCRIPCION}}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e5a55'/%3E%3Cpath d='M14 20h16c4 0 6 2 6 6v22c0-4-2-6-6-6H14z' fill='%23faf7f0'/%3E%3Cpath d='M50 20H34c-4 0-6 2-6 6v22c0-4 2-6 6-6h16z' fill='%23e8d9b8'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../assets/style.css">
 </head>
@@ -28,26 +28,15 @@
         <li><a href="../investigacion/index.html">Investigación</a></li>
       </ul>
       <p class="nav-label">Fármacos</p>
-      <ul><li><a href="lisdexanfetamina.html">Lisdexanfetamina</a></li></ul>
+      <ul>{{NAV_FARMACOS}}</ul>
       <p class="nav-label">Nootrópicos</p>
-      <ul><li><a href="nootropicos.html">Nootrópicos</a></li></ul>
+      <ul>{{NAV_NOOTROPICOS}}</ul>
       <p class="nav-label">Temas</p>
-      <ul>
-        <li><a href="adicciones.html">Estimulantes y adicciones</a></li>
-        <li><a href="seguridad.html">Seguridad y regulación</a></li>
-        <!-- 3. Añade aquí el enlace al artículo nuevo:
-        <li><a href="MI-ARTICULO.html">Título corto</a></li>
-        -->
-      </ul>
+      <ul>{{NAV_TEMAS}}</ul>
       <p class="nav-label">Referencia</p>
-      <ul>
-        <li><a href="bitacora.html">Bitácora</a></li>
-        <li><a href="notas.html">Notas</a></li>
-        <li><a href="glosario.html">Glosario</a></li>
-        <li><a href="referencias.html">Referencias</a></li>
-      </ul>
+      <ul>{{NAV_REFERENCIA}}</ul>
     </nav>
-    <p class="side-foot">Actualizado el FECHA.<br>Contenido académico.</p>
+    <p class="side-foot">Actualizado el {{FECHA}}.<br>Contenido académico.</p>
   </aside>
 
   <div class="main">
@@ -62,33 +51,15 @@
     <main id="contenido" class="content">
       <article class="article">
         <header class="art-head">
-          <!-- 4. Categoría y título -->
-          <p class="kicker">Categoría · Tipo</p>
-          <h1>TÍTULO DEL ARTÍCULO</h1>
-          <p class="lede">Una frase que resuma de qué trata y por qué importa.</p>
-          <p class="art-meta">Actualizado el FECHA · N palabras · N min de lectura</p>
+          <p class="kicker">{{KICKER}}</p>
+          <h1>{{TITULO}}</h1>
+          <p class="lede">{{LEDE}}</p>
+          <p class="art-meta">{{META}}</p>
         </header>
 
-        <div class="art-grid no-toc">
-          <div class="prose" id="prose">
-            <!-- 5. El contenido, en HTML sencillo:
-                 <p>párrafo</p>
-                 <h2>subtítulo</h2>
-                 <h3>subtítulo menor</h3>
-                 <ul><li>punto</li></ul>
-                 <blockquote><p>cita</p></blockquote>
-                 <a href="https://...">enlace</a>
-                 <strong>negrita</strong> <em>cursiva</em>
-            -->
-            <p>Primer párrafo del artículo.</p>
-
-            <h2>Primer apartado</h2>
-            <p>Contenido del apartado.</p>
-
-            <h2>Referencias</h2>
-            <ul>
-              <li>Autor. <em>Título</em>. Revista. Año;volumen:páginas. doi:...</li>
-            </ul>
+        <div class="art-grid{{GRID_CLASS}}">
+{{TOC}}          <div class="prose" id="prose">
+{{PROSE}}
           </div>
         </div>
       </article>

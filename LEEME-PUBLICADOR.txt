@@ -1,0 +1,28 @@
+PUBLICADOR AUTOMÁTICO DE WikiSeek — instalar una vez
+====================================================
+
+Este paquete añade 5 archivos y, de paso, publica tu monografía sobre
+efectos extrapiramidales y síndrome neuroléptico maligno.
+
+1. Descomprime el ZIP en la tablet o en la computadora.
+2. Entra en github.com/rogerabantomarin-eng/WikiSeek
+3. Pulsa "Add file" -> "Upload files".
+4. Arrastra (o selecciona) las carpetas .github, scripts, articulos y fuentes,
+   y los archivos como-publicar.md y este LEEME.
+   GitHub las mezcla con las que ya existen; no borra nada.
+5. Abajo: "Commit changes". Espera 2 minutos.
+6. Pestaña "Actions": el trabajo "Publicar artículos" debe quedar en verde.
+   Ese trabajo crea la página del artículo, la tarjeta de la portada, el
+   enlace del menú y la entrada del buscador.
+
+DESPUÉS, para publicar cualquier otro artículo:
+  Add file -> Create new file -> nombre: algo.md -> pega el texto con su
+  cabecera -> Commit changes. Nada más.
+
+Si el trabajo sale en rojo por permisos:
+  Settings -> Actions -> General -> Workflow permissions ->
+  "Read and write permissions" -> Save -> vuelve a lanzar el trabajo en
+  Actions ("Re-run all jobs").
+
+OJO: en este paquete NO van los libros de otros autores (Honorio Delgado,
+Ortiz Cabanillas). Sus derechos no permiten publicarlos en abierto.

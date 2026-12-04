@@ -1,54 +1,69 @@
-# Cómo publicar un artículo nuevo (5 minutos, sin ayuda de nadie)
+# Cómo publicar en WikiSeek (3 pasos, desde el teléfono)
 
-Esta es la receta corta. La guía completa —crear la cuenta, activar el sitio, comprobar— está en
-[`GUIA-GITHUB.md`](GUIA-GITHUB.md).
+Ya no hay que tocar `index.html`, ni el menú, ni `CITATION.cff`, ni ramas.
+Escribe un archivo de texto en `fuentes/` y GitHub hace el resto solo.
 
-## 1. Prepara el archivo
+## 1. Crear el archivo
 
-1. Copia `articulos/_plantilla.html` y renómbralo con el nombre del artículo, sin espacios ni tildes:
-   `articulos/ansiedad-social.html`.
-2. Ábrelo con cualquier editor de texto (Notepad, VS Code, incluso el Bloc de notas) y cambia:
-   - El `<title>` y la `<meta name="description">`.
-   - `<h1>`, `lede` y `art-meta` (fecha, número de palabras).
-   - El contenido dentro de `<div class="prose">`.
-3. Guarda.
+En el repositorio: **Add file → Create new file**.
+Nombre, por ejemplo: `efectos-extrapiramidales.md`.
 
-## 2. Enlázalo en dos sitios
+## 2. Pegar el texto
 
-**a) La barra lateral de la propia página**: en el bloque «Temas», añade
+Copia el bloque de abajo, cámbialo y pégalo. Lo único obligatorio es el título;
+si no pones cabecera, se usa el nombre del archivo como título.
 
-```html
-<li><a href="ansiedad-social.html">Ansiedad social</a></li>
+```markdown
+---
+titulo: Efectos adversos extrapiramidales y síndrome neuroléptico maligno
+categoria: Temas
+tipo: Artículo
+resumen: Una frase que resuma el artículo; aparece en la portada y en Google.
+menu: Extrapiramidales
+fecha: 2026-12-04
+etiquetas: EPS, NMS, antipsicóticos
+---
+
+Primer párrafo. Los párrafos se separan con una línea en blanco.
+
+## Un apartado
+
+Texto normal, con **negrita**, *cursiva* y [enlaces](https://ejemplo.org).
+
+- Una lista
+- Otro punto
+
+> Una cita o un resumen destacado.
+
+## Referencias
+
+- Autor. *Título*. Revista. Año;volumen:páginas. doi:...
 ```
 
-**b) La portada** (`index.html`, en la raíz): copia una tarjeta existente y cámbiale el enlace, el título y la descripción:
+## 3. Guardar y esperar
 
-```html
-<a class="card" href="articulos/ansiedad-social.html" data-cat="temas" data-title="Ansiedad social">
-  <span class="card-cat">Temas</span>
-  <h2>Ansiedad social</h2>
-  <p>Una frase que describa el artículo.</p>
-  <span class="card-meta">1.200 palabras · Artículo</span>
-</a>
-```
+**Commit changes**. En uno o dos minutos, GitHub habrá creado la página del
+artículo, la tarjeta de la portada, el enlace del menú, la entrada del buscador
+y el `sitemap.xml`. Recarga la web con `Ctrl + F5`.
 
-## 3. Súbelo a GitHub
+## Qué hace exactamente
 
-1. Entra en `github.com/TU-USUARIO/wikiseek`.
-2. **Add file → Upload files**.
-3. Arrastra el archivo nuevo (y, si tocaste la portada, también `index.html`).
-4. Abajo, escribe qué cambiaste y pulsa **Commit changes**.
-5. Espera de uno a dos minutos. Recarga la web con `Ctrl + F5`.
+El archivo `.github/workflows/publicar.yml` se dispara cuando cambia algo en
+`fuentes/` y ejecuta `scripts/generar.py`, que:
 
-## 4. Comprueba
+1. convierte el Markdown en `articulos/<nombre>.html` con la plantilla;
+2. añade la tarjeta en la portada;
+3. añade el enlace en el menú lateral de todas las páginas;
+4. actualiza el buscador (`assets/search-data.js`) y `sitemap.xml`.
 
-- Abre `https://TU-USUARIO.github.io/wikiseek/` y busca el artículo en la portada.
-- Entra al artículo y comprueba que el menú y el pie funcionan.
-- Si algo se ve mal, no entres en pánico: GitHub guarda cada cambio. **History** → elige la versión anterior → **Revert**.
+Los artículos que ya existen **no se regeneran**: conservan su diseño. Solo se
+crean los nuevos. Si algún día quieres rehacer uno desde su Markdown, bórralo
+primero (`articulos/<nombre>.html`) y el siguiente commit lo vuelve a crear.
 
-## Reglas de la casa
+## Si sale mal
 
-- Un archivo, un tema. Si el artículo crece, se parte en dos.
-- Las referencias van al final, con DOI cuando exista.
-- Nada de datos de pacientes: ni iniciales, ni fechas, ni lugares reconocibles.
-- Si el artículo contradice algo ya publicado, se dice en el texto y se enlaza.
+- **Actions** → último trabajo «Publicar artículos». En rojo, el registro dice
+  qué archivo falló.
+- **History** → versión anterior → **Revert**.
+- Si el trabajo no se ejecuta, revisa **Settings → Actions → General**:
+  «Workflow permissions» debe permitir *Read and write*.
