@@ -125,5 +125,17 @@
     "etiquetas": [],
     "palabras": 0,
     "card": true
+  },
+  {
+    "slug": "mi-documento",
+    "titulo": "Mi documento.",
+    "menu": "Mi documento.",
+    "resumen": "",
+    "categoria": "temas",
+    "tipo": "Artículo",
+    "fecha": "2026-12-04",
+    "etiquetas": [],
+    "palabras": 0,
+    "card": true
   }
 ]
