@@ -1,5 +1,10 @@
 # WikiSeek — sitio público
 
+> **Para publicar un artículo nuevo:** abre
+> <https://github.com/rogerabantomarin-eng/WikiSeek/new/main/fuentes>,
+> escribe el nombre `algo.md`, pega el texto y pulsa *Commit changes*.
+> Instrucciones completas en [`PUBLICAR.md`](PUBLICAR.md).
+
 Sitio estático de la biblioteca WikiSeek, los tres libros y los protocolos de investigación de Roger Abanto Marín.
 
 Publicado en: https://rogerabantomarin-eng.github.io/WikiSeek/
