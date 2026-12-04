@@ -1,0 +1,117 @@
+[
+  {
+    "slug": "lisdexanfetamina",
+    "titulo": "Lisdexanfetamina",
+    "menu": "Lisdexanfetamina",
+    "resumen": "Profármaco de dexanfetamina: química, farmacología, eficacia en TDAH y trastorno por atracones, seguridad, abuso y situación regulatoria en el Perú.",
+    "categoria": "farmacos",
+    "tipo": "Informe",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 7795,
+    "card": true
+  },
+  {
+    "slug": "nootropicos",
+    "titulo": "Nootrópicos",
+    "menu": "Nootrópicos",
+    "resumen": "Guía integral de fármacos, suplementos y productos comercializados como potenciadores cognitivos: evidencia, dosis, seguridad, ética y regulación.",
+    "categoria": "nootropicos",
+    "tipo": "Informe",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 8257,
+    "card": true
+  },
+  {
+    "slug": "adicciones",
+    "titulo": "Estimulantes y adicciones",
+    "menu": "Estimulantes y adicciones",
+    "resumen": "Sustitución agonista, evidencia en cocaína y metanfetamina, y manejo del TDAH comórbido con trastorno por consumo de sustancias.",
+    "categoria": "temas",
+    "tipo": "Artículo",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 690,
+    "card": true
+  },
+  {
+    "slug": "seguridad",
+    "titulo": "Seguridad, interacciones y regulación de los nootrópicos",
+    "menu": "Seguridad y regulación",
+    "resumen": "Riesgos cardiovasculares, psiquiátricos, hepáticos y hematológicos; interacciones; regulación y señales de alarma.",
+    "categoria": "temas",
+    "tipo": "Artículo",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 674,
+    "card": true
+  },
+  {
+    "slug": "bitacora",
+    "titulo": "Bitácora de la biblioteca",
+    "menu": "Bitácora",
+    "resumen": "Cronología de las consultas, los entregables y las conclusiones principales de la biblioteca.",
+    "categoria": "referencia",
+    "tipo": "Artículo",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 571,
+    "card": true
+  },
+  {
+    "slug": "notas",
+    "titulo": "Notas",
+    "menu": "Notas",
+    "resumen": "",
+    "categoria": "referencia",
+    "tipo": "Artículo",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 0,
+    "card": false
+  },
+  {
+    "slug": "glosario",
+    "titulo": "Glosario",
+    "menu": "Glosario",
+    "resumen": "Términos de farmacología, neurología y regulación usados en los artículos.",
+    "categoria": "referencia",
+    "tipo": "Artículo",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 459,
+    "card": true
+  },
+  {
+    "slug": "referencias",
+    "titulo": "Referencias",
+    "menu": "Referencias",
+    "resumen": "Bibliografía completa de los informes de lisdexanfetamina y nootrópicos.",
+    "categoria": "referencia",
+    "tipo": "Índice",
+    "fecha": "",
+    "etiquetas": [],
+    "palabras": 1549,
+    "card": true
+  },
+  {
+    "slug": "efectos-adversos-extrapiramidales",
+    "titulo": "Efectos adversos extrapiramidales y síndrome neuroléptico maligno",
+    "menu": "Extrapiramidales",
+    "resumen": "Síntesis neurobiológica, fenomenología clínica y actualización terapéutica de los trastornos del movimiento inducidos por antipsicóticos y antieméticos.",
+    "categoria": "temas",
+    "tipo": "Artículo",
+    "fecha": "2026-12-04",
+    "etiquetas": [
+      "EPS",
+      "SEP",
+      "NMS",
+      "antipsicóticos",
+      "discinesia tardía",
+      "acatisia"
+    ],
+    "palabras": 2759,
+    "card": true
+  }
+]
